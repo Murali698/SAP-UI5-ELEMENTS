@@ -1,0 +1,11 @@
+<mvc:View controllerName="com.muralikrishna.project1.project1.controller.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="FLASH ">
+    <content>
+    <Text id="_IDGenText" text=" let’s dive into Master Data in SAP MM — this is the backbone of the entire procurement process. Since you’re already hands-on with SAP MM, I’ll explain it in a structured way with examples so you can connect it to configuration and business lo
+"></Text>
+</content>
+    </Page>
+
+</mvc:View>
